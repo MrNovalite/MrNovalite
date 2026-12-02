@@ -20,7 +20,7 @@
 <p align="center">
   <a href="https://novaliite.atabook.org/">
  <img width="135" src="https://i.imgur.com/dPLijDP.png"/>
-</a> ⠀  <img width="60" src="https://64.media.tumblr.com/6c201a4a905e37db4b4a8a3dff366fd9/b1e70f12f0aab4e2-9a/s1280x1920/921425622e110a7202eeda978818e6db11bab0b2.gifv"/> ⠀ <a href="https://astrozdreamz.straw.page/"/>
+</a> ⠀  <img width="60" src="https://64.media.tumblr.com/6c201a4a905e37db4b4a8a3dff366fd9/b1e70f12f0aab4e2-9a/s1280x1920/921425622e110a7202eeda978818e6db11bab0b2.gifv"/> ⠀ <a href="https://mrnovaliite.straw.page"/>
  <img width="135" src="https://i.imgur.com/6AZAlzd.png"/>
 </a> 
 
